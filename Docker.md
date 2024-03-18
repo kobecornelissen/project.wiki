@@ -1,22 +1,37 @@
 # Inleiding tot docker
 ## Korte uitleg over docker
-Docker is een platform voor het ontwikkelen, verzenden en uitvoeren van applicaties binnen geïsoleerde omgevingen. Deze geïsoleerde omgevingen noemen we containers. Docker maakt het gemakkelijk om deze containers te maken, te delen en overal te laten draaien, of het nu op je computer, in de cloud of elders is. Dit maakt het makkelijker voor ontwikkelaars om hun software overal te laten werken, zonder zich zorgen te hoeven maken over verschillende computerinstellingen of problemen met compatibiliteit.
+Docker is een open-source platform dat is ontworpen om het bouwen, delen en uitvoeren van containers te vereenvoudigen. Het laat toe om applicaties en hun dependencies te isoleren in lichtgewicht, zelfstandige omgevingen, bekend als Docker-containers. Deze containers kunnen vervolgens worden uitgevoerd op vrijwel elk systeem met Docker geïnstalleerd, ongeacht de onderliggende infrastructuur.
  
 ## Belangrijkste concepten
-### Images
 ### Containers
-Containers bevatten alle minimaal benodigde onderdelen om je programma te laten werken. Inclusief code, andere programma's, bestanden, systeembibliotheken en instellingen. In tegenstelling tot virtuele machines (VM's) bevat een Docker-container dus geen volledig besturingssysteem. Hierdoor kunnen ze sneller opstarten en verbruiken ze minder resources.
+Docker-containers zijn draagbare, uitvoerbare eenheden die zijn gebaseerd op Docker-images. Elke container is geïsoleerd van andere containers en bevat alles wat nodig is om een specifieke applicatie uit te voeren, inclusief de runtime, bestanden en systeembronnen.
+### Images
+Docker-images vormen de basis van Docker-containers. Een Docker-image is een read-only sjabloon waarmee een Docker-container kan worden gemaakt. Images bevatten de applicatiecode, runtime, bibliotheken, afhankelijkheden en andere configuratiebestanden die nodig zijn om een specifieke applicatie uit te voeren.
 ### Dockerfile
+Een Dockerfile is een tekstbestand waarin de instructies staan voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de afbeelding te maken die nodig is om de applicatie uit te voeren in een container.
 ### Docker Hub
 
 # Installatie-instructies
 
 # Basiscommando's
 ## docker run
+Dit commando laat een Docker-container maken, configureren en starten op basis van de Docker-image.
+commando gevolgd door "-p" (staat voor poort), gevolgd door de poort waarop de container moet runnen, gevolgd door de image.
 ## docker build
-## docker ps
-## docker images
+Dit commando laat een Docker-image maken op basis van wat er in een Dockerfile staat.
+commando gevolgd door -t, gevolgd door de image naam, gevolgd door een punt (geeft aan dat de dockerfile in de huidige directory staat)
 
+## docker ps
+Dit commando geeft een overzicht van welke containers er momenteel actief zijn op het Docker-systeem en basisinformatie over deze container.
+
+## docker images
+Dit commando wordt gebruikt om een overzicht te krijgen van alle beschikbare Docker-images op het Docker-systeem.
+
+## docker stop 
+Dit commando wordt gebruikt om één of meerdere containers te laten stoppen met runnen. 
+
+## docker rm
+Dit commando wordt gebruikt om één of meerdere containers te verwijderen.
 
 # Dockerfile
 
