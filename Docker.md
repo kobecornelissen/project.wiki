@@ -12,6 +12,12 @@ Een Dockerfile is een tekstbestand waarin de instructies staan voor het bouwen v
 ### Docker Hub
 
 # Installatie-instructies
+1. Ga naar de officiële Docker-website: https://www.docker.com/products/docker-desktop.
+1. Klik op de knop "Download Docker Desktop".
+1. Selecteer het gewenste besturingssysteem.
+1. Open het gedownloade bestand.
+1. Accepteer de licentieovereenkomst en volg de instructies op het scherm om de installatie te voltooien.
+1. Als alle intructies afgerond zijn kan docker desktop uitgevoerd worden.
 
 # Basiscommando's
 ## docker run
