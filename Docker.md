@@ -27,7 +27,7 @@ Dit commando laat een Docker-container maken, configureren en starten op basis v
 ## docker build
 Dit commando laat een Docker-image maken op basis van wat er in een Dockerfile staat.
 
---> Commando gevolgd door -t, gevolgd door de image naam, gevolgd door een punt (geeft aan dat de dockerfile in de huidige directory staat)
+--> Commando gevolgd door -t (image markeren), gevolgd door de image naam, gevolgd door een punt (geeft aan dat de dockerfile in de huidige directory staat).
 
 ## docker ps
 Dit commando geeft een overzicht van welke containers er momenteel actief zijn op het Docker-systeem en basisinformatie over deze container.
@@ -38,10 +38,11 @@ Dit commando wordt gebruikt om een overzicht te krijgen van alle beschikbare Doc
 ## docker stop 
 Dit commando wordt gebruikt om één of meerdere containers te laten stoppen met runnen. 
 
---> Commando gevolgd door 
+--> Commando gevolgd door id van de container.
 ## docker rm
 Dit commando wordt gebruikt om één of meerdere containers te verwijderen.
 
+--> Commando gevolgd door id van de container.
 # Dockerfile
 
 # Docker Compose
