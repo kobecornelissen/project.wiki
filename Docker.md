@@ -22,10 +22,12 @@ Een Dockerfile is een tekstbestand waarin de instructies staan voor het bouwen v
 # Basiscommando's
 ## docker run
 Dit commando laat een Docker-container maken, configureren en starten op basis van de Docker-image.
-commando gevolgd door "-p" (staat voor poort), gevolgd door de poort waarop de container moet runnen, gevolgd door de image.
+
+--> Commando gevolgd door "-p" (staat voor poort), gevolgd door de poort waarop de container moet runnen, gevolgd door de image.
 ## docker build
 Dit commando laat een Docker-image maken op basis van wat er in een Dockerfile staat.
-commando gevolgd door -t, gevolgd door de image naam, gevolgd door een punt (geeft aan dat de dockerfile in de huidige directory staat)
+
+--> Commando gevolgd door -t, gevolgd door de image naam, gevolgd door een punt (geeft aan dat de dockerfile in de huidige directory staat)
 
 ## docker ps
 Dit commando geeft een overzicht van welke containers er momenteel actief zijn op het Docker-systeem en basisinformatie over deze container.
@@ -36,6 +38,7 @@ Dit commando wordt gebruikt om een overzicht te krijgen van alle beschikbare Doc
 ## docker stop 
 Dit commando wordt gebruikt om één of meerdere containers te laten stoppen met runnen. 
 
+--> Commando gevolgd door 
 ## docker rm
 Dit commando wordt gebruikt om één of meerdere containers te verwijderen.
 
