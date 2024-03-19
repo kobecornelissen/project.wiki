@@ -19,6 +19,7 @@ Een Dockerfile is een tekstbestand waarin de instructies staan voor het bouwen v
 1. Accepteer de licentieovereenkomst en volg de instructies op het scherm om de installatie te voltooien.
 1. Als alle intructies afgerond zijn kan docker desktop uitgevoerd worden.
 
+Als er problemen zijn bij de installatie van Docker desktop: https://docs.docker.com/engine/install/
 # Basiscommando's
 ## docker run
 Dit commando laat een Docker-container maken, configureren en starten op basis van de Docker-image.
