@@ -46,4 +46,27 @@ Dit commando wordt gebruikt om één of meerdere containers te verwijderen.
 --> Commando gevolgd door id van de container.
 # Dockerfile
 
+## Introductie
+Een Dockerfile is een simpel tekstscript met instructies die gevolgd moeten worden om de container te kunnen opstarten. Zo kunnen ontwikkelaars makkelijk de configuratie van een Dockerfile definiëren. Elke regel in een Dockerfile vertegenwoordigt een instructie voor Docker om een bepaalde actie uit te voeren tijdens het bouwen van het containerimage. enkele voorbeelden zijn het kopiëren van bestanden naar de container, het installeren van softwarepakketten, het instellen van omgevingsvariabelen, het specificeren van de werkmap en de poorten definiëren.
+
+## Voorbeeld
+Als voorbeeld gebruiken we de Dockerfile van de Docker 101 tutorial.
+
+
 # Docker Compose
+
+## Introductie 
+Docker Copmose is een tool waarmee je eenvoudig multi-container Docker-applicaties kunt definiëren en beheren. Dit gebeurt door middel van een YAML-configuratiebestand. Met Docker Compose kun je de verschillende services, netwerkinstellingen, volumes en andere configuratie-opties van je applicatie specificeren, waardoor het gemakkelijker wordt om complexe applicatiestacks te bouwen en te implementeren. 
+
+Docker Compose is ook sterk voor lokale ontwikkeling. het maakt het gemakkelijk om je applicatie lokaal te ontwikkelen en te testen door alle benodigde services in containers uit te voeren.
+
+## Anatomie van Docker Compose
+Dankzij Docker Compose kunnen we meerdere containers combineren tot 1 stack. Dit doen we op basis van een docker-compose configuratie. Elke container in onze stack is een service. 
+
+### Services 
+Een service in Docker Compose vertegenwoordigt een container die een specifieke taak uitvoert als onderdeel van je applicatie. Dit kan bijvoorbeeld een webserver, een database of een cache-service zijn.
+
+### Docker Compose-bestand (docker-compose.yml)
+Het Docker Compose-bestand is een YAML-configuratiebestand waarin je de services, netwerkinstellingen, volumes en andere configuratie-opties van je applicatie definieert. Dit bestand vormt de basis van je Docker Compose-project.
+
+## Voorbeeld
