@@ -10,7 +10,9 @@ Docker-images vormen de basis van Docker-containers. Een Docker-image is een rea
 ### Dockerfile
 Een Dockerfile is een tekstbestand waarin de instructies staan voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de afbeelding te maken die nodig is om de applicatie uit te voeren in een container.
 ### Docker Hub
+Docker Hub is een centrale plaats waarin gebruikers docker images kunnen delen, opslaan, downloaden, beheren,...
 
+Het maakt samenwerking eenvoudiger, versnelt ontwikkelingscycli en ondersteunt best practices in softwareontwikkeling en deployment.
 # Installatie-instructies
 1. Ga naar de officiële Docker-website: https://www.docker.com/products/docker-desktop.
 1. Klik op de knop "Download Docker Desktop".
