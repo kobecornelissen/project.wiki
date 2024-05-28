@@ -3,15 +3,20 @@
 ### korte uitleg over welk CMS je gekozen hebt, en waarom.
 Ik heb informatie opgezocht over de 3 beschikbare Content Management Systemen:
 * Drupal
-
-     
-
+  * Flexibiliteit en Kracht: Drupal is zeer flexibel en kan complexe sites beheren.
+  * Geavanceerde Gebruikersrechten: Biedt krachtige gebruikers- en toegangsbeheer.   
+  * Modules: Er zijn veel modules beschikbaar om de functionaliteit uit te breiden.
+> Voor Geavanceerde Gebruikers en Complexe Sites
 * Wordpress
- * Gebruiksvriendelijk: WordPress is bekend om zijn gebruiksvriendelijke interface en grote gemeenschap.
-     
-
+  * Gebruiksvriendelijk: WordPress is bekend om zijn gebruiksvriendelijke interface en grote gemeenschap.
+  * Extensies en Thema's: Er zijn duizenden plugins en thema's beschikbaar.  
+  * Documentatie en Ondersteuning: Uitgebreide documentatie en een actieve community.
+> Voor Beginners en Snelle Implementatie
 * Joomla
-
+  * Gebruikersbeheer: Sterk gebruikersbeheer en toegangscontrole.
+  * Extensies: Veel extensies en thema's beschikbaar.
+  * Gebruiksvriendelijk: Minder complex dan Drupal, maar krachtiger dan WordPress.
+> Gebalanceerde Optie: Middenweg tussen gebruiksvriendelijkheid en flexibiliteit.
 joomla
 ### Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
 ## opstart-instructies
