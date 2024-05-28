@@ -18,6 +18,7 @@ Ik heb informatie opgezocht over de 3 beschikbare Content Management Systemen:
   * Gebruiksvriendelijk: Minder complex dan Drupal, maar krachtiger dan WordPress.
 > Gebalanceerde Optie: Middenweg tussen gebruiksvriendelijkheid en flexibiliteit.
 
+
 Omdat ik nog niet veel ervaring heb met het opzetten van een cms heb ik gekozen voor Wordpress. Ze bieden een gebruiksvriendelijke interface, uitgebreide gemeenschapsondersteuning en aanpasbaarheid met plugins en themes.
 
 ### Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
