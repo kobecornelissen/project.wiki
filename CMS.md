@@ -4,7 +4,7 @@
 Ik heb informatie opgezocht over de 3 beschikbare Content Management Systemen:
 * Drupal
 
-drupal
+     drupal heuifapiubfangrngoieajgimjnoievjtoat
 
 * Wordpress
 
