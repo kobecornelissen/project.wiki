@@ -27,8 +27,15 @@ Omdat ik nog niet veel ervaring heb met het opzetten van een cms heb ik gekozen 
 ## opstart-instructies
 ### Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
 ### Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
-[WordPress Codex](https://codex.wordpress.org/): Dit is de officiële documentatiesite van WordPress met uitgebreide handleidingen en tutorials.
-[WordPress.org Support Forums](https://wordpress.org/support/forums/): Hier kun je vragen stellen en door eerdere threads bladeren om oplossingen voor veelvoorkomende problemen te vinden.
+#### Officiële WordPress Documentatie
+* [WordPress Codex](https://codex.wordpress.org/): Dit is de officiële documentatiesite van WordPress met uitgebreide handleidingen en tutorials.
+* [WordPress.org Support Forums](https://wordpress.org/support/forums/): Hier kun je vragen stellen en door eerdere threads bladeren om oplossingen voor veelvoorkomende problemen te vinden.
+#### Youtube tutorials
+* [WPBeginner](https://www.youtube.com/@wpbeginner)
+* [WPCrafter](https://www.youtube.com/@WPCrafter)
+#### Sociale media
+* [Reddit](https://www.reddit.com/r/Wordpress/?rdt=51597)
+* Facebook: [Advanced WordPress](https://www.facebook.com/groups/advancedwp/) en [WordPress Help and Share](https://www.facebook.com/groups/wp.help.support/)
 ## mijn cv pagina
 ### Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
 ### Voeg screenshots toe waarbij je de stappen aantoont.
