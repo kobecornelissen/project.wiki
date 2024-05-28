@@ -34,7 +34,7 @@ Gevolgd door de poort waarop de container moet runnen, gevolgd door de naam van 
 ## docker build
 Dit commando laat een Docker-image maken op basis van wat er in een Dockerfile staat.
 
-```docker build -t getting-started .````
+```docker build -t getting-started .```
 
  "-t" (image markeren)
 
