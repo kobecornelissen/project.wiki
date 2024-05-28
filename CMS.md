@@ -7,7 +7,7 @@ Ik heb informatie opgezocht over de 3 beschikbare Content Management Systemen:
      
 
 * Wordpress
-  * Gebruiksvriendelijk: WordPress is bekend om zijn gebruiksvriendelijke interface en grote gemeenschap.
+ * Gebruiksvriendelijk: WordPress is bekend om zijn gebruiksvriendelijke interface en grote gemeenschap.
      
 
 * Joomla
