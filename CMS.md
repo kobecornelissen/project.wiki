@@ -1,6 +1,13 @@
 # CMS
 ## inleiding Joomla
-### Korte uitleg over welk CMS je gekozen hebt, en waarom.
+### korte uitleg over welk CMS je gekozen hebt, en waarom.
+Ik heb informatie opgezocht over de 3 beschikbare Content Management Systemen:
+* Drupal
+drupal
+* Wordpress
+wordpress
+* Joomla
+joomla
 ### Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
 ## opstart-instructies
 ### Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
