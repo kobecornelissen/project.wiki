@@ -36,7 +36,9 @@ Gevolgd door de poort waarop de container moet runnen, gevolgd door de naam van 
 ## docker build
 Dit commando laat een Docker-image maken op basis van wat er in een Dockerfile staat.
 
-```docker build -t getting-started .```
+```
+   docker build -t getting-started .
+```
 
  "-t" (image markeren)
 
@@ -46,23 +48,31 @@ Gevolgd door de image naam.
 ## docker ps
 Dit commando geeft een overzicht van welke containers er momenteel actief zijn op het Docker-systeem en basisinformatie over deze container.
 
-```docker ps```
+```
+   docker ps
+```
 
 ## docker images
 Dit commando wordt gebruikt om een overzicht te krijgen van alle beschikbare Docker-images op het Docker-systeem.
 
-```docker images```
+```
+   docker images
+```
 
 ## docker stop 
 Dit commando wordt gebruikt om één of meerdere containers te laten stoppen met runnen. 
 
-```docker stop ```
+```
+   docker stop
+```
 
 --> Commando gevolgd door id van de container.
 ## docker rm
 Dit commando wordt gebruikt om één of meerdere containers te verwijderen.
 
-```docker rm```
+```
+   docker rm
+```
 
 --> Commando gevolgd door id van de container.
 # Dockerfile
@@ -74,11 +84,11 @@ Een Dockerfile is een simpel tekstscript met instructies die gevolgd moeten word
 Als voorbeeld gebruiken we de Dockerfile van de Docker 101 tutorial.
 
 ```
-FROM node:18-alpine
-WORKDIR /app
-COPY . .
-RUN yarn install --production
-CMD ["node", "src/index.js"]`
+   FROM node:18-alpine
+   WORKDIR /app
+   COPY . .
+   RUN yarn install --production
+   CMD ["node", "src/index.js"]`
 ```
 
 "FROM" De basis image die gebruikt wordt voor de dockerimage.
