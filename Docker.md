@@ -1,4 +1,5 @@
 # Inleiding tot docker
+![Docker logo] (https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.docker.com%2Fcompany%2Fnewsroom%2Fmedia-resources%2F&psig=AOvVaw3NxY3LoN3BeJ8bBYnq7cUq&ust=1717000091580000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCOjh6_bhsIYDFQAAAAAdAAAAABAE)
 ## Korte uitleg over docker
 Docker is een open-source platform dat is ontworpen om het bouwen, delen en uitvoeren van containers te vereenvoudigen. Het laat toe om applicaties en hun dependencies te isoleren in lichtgewicht, zelfstandige omgevingen, bekend als Docker-containers. Deze containers kunnen vervolgens worden uitgevoerd op vrijwel elk systeem met Docker geïnstalleerd, ongeacht de onderliggende infrastructuur.
  
