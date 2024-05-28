@@ -23,9 +23,13 @@ Als er problemen zijn bij de installatie van Docker desktop: https://docs.docker
 # Basiscommando's
 ## docker run
 Dit commando laat een Docker-container maken, configureren en starten op basis van de Docker-image.
+
 `docker run -d -p 80:80 docker/getting-started`
+
  "-d" run de container in detached mode (op de achtergrond).
+
  "-p" staat voor poort.
+
 Gevolgd door de poort waarop de container moet runnen, gevolgd door de naam van de image.
 ## docker build
 Dit commando laat een Docker-image maken op basis van wat er in een Dockerfile staat.
