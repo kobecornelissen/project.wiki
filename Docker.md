@@ -27,25 +27,40 @@ Dit commando laat een Docker-container maken, configureren en starten op basis v
 ```docker run -d -p 80:80 docker/getting-started```
 
  "-d" run de container in detached mode (op de achtergrond).
+
  "-p" staat voor poort.
+
 Gevolgd door de poort waarop de container moet runnen, gevolgd door de naam van de image.
 ## docker build
 Dit commando laat een Docker-image maken op basis van wat er in een Dockerfile staat.
 
---> Commando gevolgd door -t (image markeren), gevolgd door de image naam, gevolgd door een punt (geeft aan dat de dockerfile in de huidige directory staat).
+```docker build -t getting-started .````
 
+ "-t" (image markeren)
+
+Gevolgd door de image naam.
+
+ "." geeft aan dat de dockerfile in de huidige directory staat
 ## docker ps
 Dit commando geeft een overzicht van welke containers er momenteel actief zijn op het Docker-systeem en basisinformatie over deze container.
+
+```docker ps```
 
 ## docker images
 Dit commando wordt gebruikt om een overzicht te krijgen van alle beschikbare Docker-images op het Docker-systeem.
 
+```docker images```
+
 ## docker stop 
 Dit commando wordt gebruikt om één of meerdere containers te laten stoppen met runnen. 
+
+```docker stop ```
 
 --> Commando gevolgd door id van de container.
 ## docker rm
 Dit commando wordt gebruikt om één of meerdere containers te verwijderen.
+
+```docker rm```
 
 --> Commando gevolgd door id van de container.
 # Dockerfile
@@ -56,6 +71,29 @@ Een Dockerfile is een simpel tekstscript met instructies die gevolgd moeten word
 ## Voorbeeld
 Als voorbeeld gebruiken we de Dockerfile van de Docker 101 tutorial.
 
+```
+FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN yarn install --production
+CMD ["node", "src/index.js"]`
+```
+
+"FROM" De basis image die gebruikt wordt voor de dockerimage.
+
+"node:18-alpine" Officiële Node.js image.
+
+"WORKDIR" De directory waar in gewerkt word. Als de directory niet bestaat, wordt deze aangemaakt.
+
+"COPY . ." Dit kopieert alle nodige bestanden en mappen van je lokale directory naar de werkdirectory. 
+
+"RUN" Dit voert een shell commando uit binnen de container.
+
+"yarn install" Yarn is een pakketbeheerder voor Node.js.
+
+"-- production" Zorgt dat alleen de afhankelijkheden voor productie worden geïnstalleerd.
+
+"CMD" Het commando dat automatisch uitgevoerd wordt wanneer de container word gestart.
 
 # Docker Compose
 
