@@ -18,14 +18,56 @@ Ik heb informatie opgezocht over de 3 beschikbare Content Management Systemen:
   * Gebruiksvriendelijk: Minder complex dan Drupal, maar krachtiger dan WordPress.
 > Gebalanceerde Optie: Middenweg tussen gebruiksvriendelijkheid en flexibiliteit.
 
-
-
-
 Omdat ik nog niet veel ervaring heb met het opzetten van een cms heb ik gekozen voor Wordpress. Ze bieden een gebruiksvriendelijke interface, uitgebreide gemeenschapsondersteuning en aanpasbaarheid met plugins en themes.
 
 ### Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
 ## opstart-instructies
 ### Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
+1. Maak een projectdirectory aan:
+```
+mkdir my-wordpress-site
+cd my-wordpress-site
+```
+2. Maak een docker-compose.yml bestand en voeg de volgende inhoud toe:
+```
+version: '3.1'
+
+services:
+
+  wordpress:
+    image: wordpress
+    restart: always
+    ports:
+      - 8080:80
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: exampleuser
+      WORDPRESS_DB_PASSWORD: examplepass
+      WORDPRESS_DB_NAME: exampledb
+    volumes:
+      - wordpress:/var/www/html
+
+  db:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: exampledb
+      MYSQL_USER: exampleuser
+      MYSQL_PASSWORD: examplepass
+      MYSQL_RANDOM_ROOT_PASSWORD: '1'
+    volumes:
+      - db:/var/lib/mysql
+
+volumes:
+  wordpress:
+  db:
+```
+3. Gebruik Docker Compose om de WordPress en MySQL containers te starten:
+```
+docker-compose up -d
+
+```
+4. Ga naar [http://localhost:8080](http://localhost:8080) in je webbrowser en volg de installatie-instructies.
 ### Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 #### Officiële WordPress Documentatie
 * [WordPress Codex](https://codex.wordpress.org/): Dit is de officiële documentatiesite van WordPress met uitgebreide handleidingen en tutorials.
