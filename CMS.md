@@ -1,7 +1,7 @@
 # CMS
-## inleiding Joomla
+## inleiding 
 ### korte uitleg over welk CMS je gekozen hebt, en waarom.
-Ik heb informatie opgezocht over de 3 beschikbare Content Management Systemen:
+Ik heb informatie opgezocht over de 3 populairste Content Management Systemen:
 * Drupal
   * Flexibiliteit en Kracht: Drupal is zeer flexibel en kan complexe sites beheren.
   * Geavanceerde Gebruikersrechten: Biedt krachtige gebruikers- en toegangsbeheer.   
@@ -67,7 +67,7 @@ volumes:
 docker-compose up -d
 
 ```
-4. Ga naar [http://localhost:8080](http://localhost:8080) in je webbrowser en volg de installatie-instructies.
+4.  Ga naar [http://localhost:8080](http://localhost:8080) in je webbrowser. Kies een taal en voer de nodige gegevens in.
 ### Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 #### Officiële WordPress Documentatie
 * [WordPress Codex](https://codex.wordpress.org/): Dit is de officiële documentatiesite van WordPress met uitgebreide handleidingen en tutorials.
@@ -80,5 +80,13 @@ docker-compose up -d
 * Facebook: [Advanced WordPress](https://www.facebook.com/groups/advancedwp/) en [WordPress Help and Share](https://www.facebook.com/groups/wp.help.support/)
 ## mijn cv pagina
 ### Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
+1. Ga naar [http://localhost:8080/wp-admin](http://localhost:8080/wp-admin) in je webbrowser en log in op het WordPress-dashboard.
+2. Kies en installeer een thema:
+selecteer in het menu links "weergave" > "thema's" > "nieuw thema toevoegen"
+
+kies een gepast thema voor de site
+
+Klik op "Install" en vervolgens op "Activate" om het thema te activeren.
+3. 
 ### Voeg screenshots toe waarbij je de stappen aantoont.
 ### Voeg ook een screenshot toe met het eindresultaat.
