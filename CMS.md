@@ -102,21 +102,27 @@ docker-compose up -d
 
 5. foto toevoegen
 
-     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen. Een afbeelding element naar de container gesleept. 
+     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en een afbeelding element naar de container gesleept. 
 
      Ik heb een afbeelding van mezelf gekozen en geupload.
 
 6. tekst toevoegen
 
-     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen. Een koptekst en teksteditor element naar de container gesleept.
+     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en een koptekst en teksteditor element naar de container gesleept.
 
-     Ik heb de koptekst "intro" genoemd en mijn intro geschreven in het teksteditor element
+     Ik heb de koptekst "intro" genoemd en mijn intro geschreven in het teksteditor element. 
 
 7. Lijst toevoegen
 
-     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen. Een koptekst en icoon lijst element naar de container gesleept.
+     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en een koptekst en teksteditor element naar de container gesleept.
 
-     Ik heb 3 lijsten gemaakt: opleidingen, werkervaring en contact.
+     Ik heb een lijst gemaakt voor mijn werkervaring. In het teksteditor element heb ik een ongenummerde lijst gemaakt en ingevuld. 
+
+8. 2 lijsten naast elkaar zetten
+
+     Ik heb een container toegevoegd, raster met 2 kolommen en een koptekst en teksteditor element naar elke kolom gesleept.
+
+     Ik heb in de teksteditor elementen een lijst gemaakt met contact en opleidingen
 
 ### Voeg screenshots toe waarbij je de stappen aantoont.
 ### Voeg ook een screenshot toe met het eindresultaat.
