@@ -88,35 +88,21 @@ docker-compose up -d
 1. Ga naar [http://localhost:8080/wp-admin](http://localhost:8080/wp-admin) in je webbrowser en log in op het WordPress-dashboard.
 2. Kies en installeer een thema:
 
-* selecteer in het menu links "weergave" > "thema's" > "nieuw thema toevoegen".
-
-* Ik heb een cv thema gezocht in de zoekbalk. Ik koos voor "Personal CV Resume"
+     Ik heb een cv thema gezocht in de zoekbalk. Ik koos voor "Personal CV Resume"
 
 3. Installeer en activeer plugins:
 
-* Het thema dat ik koos raad mij enkele plugins te installeren: contact form 7, Elementor Page Builder en One Click Import. 
+     Het thema dat ik koos raad mij enkele plugins te installeren: contact form 7, Elementor Page Builder en One Click Import. 
 
-* Er komt een pop-up waarin ik de aangeraden plugins makkelijk kan installeren en activeren.
+     Er komt een pop-up waarin ik de aangeraden plugins makkelijk kan installeren en activeren.
 
 4. Nieuwe Pagina maken
 
-* selecteer in het menu links "pagina's" > "nieuwe pagina toevoegen". 
-
-* selecteer Bewerk met Elementor
-
-* geef de titel in van de website. In mijn geval is dat Kobe Cornelissen cv.
+     Ik heb een nieuwe pagina gemaakt met als titel Kobe Cornelissen CV.
 
 5. foto toevoegen
 
-* Klik op het plusje en voeg een nieuwe container toe. 
-
-* Selecteer flexbox en kolomrichting
-
-* sleep een afbeelding element naar de container.
-
-* Kies en upload een afbeelding. pas de grote eventueel aan  
-
-* Ik heb een afbeelding van mezelf geupload.
+     Ik heb een container toegevoegd, flexbox en kolomrichting. daarna een afbeelding element naar de container gesleept. Ik heb een afbeelding van mezelf gekozen en geupload.
 
 6. tekst toevoegen
 
