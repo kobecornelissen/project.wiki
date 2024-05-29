@@ -82,11 +82,17 @@ docker-compose up -d
 ### Beschrijf welke stappen je ondernomen hebt om jouw cv pagina te maken.
 1. Ga naar [http://localhost:8080/wp-admin](http://localhost:8080/wp-admin) in je webbrowser en log in op het WordPress-dashboard.
 2. Kies en installeer een thema:
+
 selecteer in het menu links "weergave" > "thema's" > "nieuw thema toevoegen"
 
-kies een gepast thema voor de site
+Ik heb een cv thema gezocht in de zoekbalk. Ik koos voor "Personal CV Resume"
 
 Klik op "Install" en vervolgens op "Activate" om het thema te activeren.
-3. 
+3. Installeer en activeer plugins:
+
+Het thema dat ik koos raad mij enkele plugins te installeren: contact form 7, Elementor Page Builder en One Click Import. 
+
+er komt een pop-up waarin ik de aangeraden plugins makkelijk kan installeren en activeren.
+
 ### Voeg screenshots toe waarbij je de stappen aantoont.
 ### Voeg ook een screenshot toe met het eindresultaat.
