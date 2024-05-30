@@ -72,6 +72,8 @@ docker-compose up -d
 ![Alt-tekst](URL-naar-afbeelding)
 ![Alt-tekst](URL-naar-afbeelding)
 
+![taalKiezen](https://github.com/kobecornelissen/project/assets/161326380/f2f243b2-2ff3-4b09-a6ab-ea046164302e)
+
 
 ### Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 #### Officiële WordPress Documentatie
