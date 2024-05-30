@@ -90,6 +90,8 @@ docker-compose up -d
 
      Ik heb een cv thema gezocht in de zoekbalk. Ik koos voor "Personal CV Resume"
 
+![kiesThema](https://github.com/kobecornelissen/project/assets/161326380/22c9b936-5948-4ba3-a9f0-5ee9a494d747)
+
 3. Installeer en activeer plugins:
 
      Ga in het menu links naar "plugins" > "nieuwe plugin toevoegen".
@@ -98,13 +100,19 @@ docker-compose up -d
 
      Er komt een pop-up waarin ik de aangeraden plugins makkelijk kan installeren en activeren. Je kan er nog andere zoeken met de zoekbalk.
 
+![plugin](https://github.com/kobecornelissen/project/assets/161326380/59ca0b84-83b2-4323-8b40-a89af53be1f4)
+
 4. Nieuwe Pagina maken
 
      Ga in het menu links naar "pagina" > "nieuw pagina toevoegen".
 
      Geef de titel in van je pagina. Klik op bewerken met elementor om de pagina te bewerken.
 
+![elementor](https://github.com/kobecornelissen/project/assets/161326380/6c7dec26-e671-4db0-8c46-325a0861173b)
+
      Ik heb een nieuwe pagina gemaakt met als titel Kobe Cornelissen CV.
+
+
 
 5. foto toevoegen
 
@@ -116,6 +124,9 @@ docker-compose up -d
 
      Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en een afbeelding van mezelf gekozen en geüpload.
 
+![afbeelding](https://github.com/kobecornelissen/project/assets/161326380/a49a96a2-c699-4826-919b-23e6d337bc2c)
+
+
 6. tekst toevoegen
 
      Klik op het plusje om een nieuwe container te maken, kies een lay-out en structuur.
@@ -125,6 +136,8 @@ docker-compose up -d
      Klik op het koptekst of teksteditor element op de pagina, links in het menu kan de tekst aangepast worden.
 
      Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en ik heb de koptekst "intro" genoemd en mijn intro geschreven in het teksteditor element. 
+
+
 
 7. Lijst toevoegen
 
