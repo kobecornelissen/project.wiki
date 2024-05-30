@@ -69,9 +69,7 @@ docker-compose up -d
 ```
 4.  Ga naar [http://localhost:8080](http://localhost:8080) in je webbrowser. Kies een taal en voer de nodige gegevens in.
 
-![taalKiezen](https://github.com/kobecornelissen/project/assets/161326380/f2f243b2-2ff3-4b09-a6ab-ea046164302e)
-
-![nodigeGegevens](https://github.com/kobecornelissen/project/assets/161326380/b6edc4b0-48bc-48dc-ba60-db8aa0e95aa9)
+![taalKiezen](https://github.com/kobecornelissen/project/assets/161326380/f2f243b2-2ff3-4b09-a6ab-ea046164302e)![nodigeGegevens](https://github.com/kobecornelissen/project/assets/161326380/b6edc4b0-48bc-48dc-ba60-db8aa0e95aa9)
 
 ### Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 #### Officiële WordPress Documentatie
