@@ -88,41 +88,67 @@ docker-compose up -d
 1. Ga naar [http://localhost:8080/wp-admin](http://localhost:8080/wp-admin) in je webbrowser en log in op het WordPress-dashboard.
 2. Kies en installeer een thema:
 
+     Ga in het menu links naar "weergave" > "thema" > "nieuw thema toevoegen".
+
      Ik heb een cv thema gezocht in de zoekbalk. Ik koos voor "Personal CV Resume"
 
 3. Installeer en activeer plugins:
 
+     Ga in het menu links naar "plugins" > "nieuwe plugin toevoegen".
+
      Het thema dat ik koos raad mij enkele plugins te installeren: contact form 7, Elementor Page Builder en One Click Import. 
 
-     Er komt een pop-up waarin ik de aangeraden plugins makkelijk kan installeren en activeren.
+     Er komt een pop-up waarin ik de aangeraden plugins makkelijk kan installeren en activeren. Je kan er nog andere zoeken met de zoekbalk.
 
 4. Nieuwe Pagina maken
+
+     Ga in het menu links naar "pagina" > "nieuw pagina toevoegen".
+
+     Geef de titel in van je pagina. Klik op bewerken met elementor om de pagina te bewerken.
 
      Ik heb een nieuwe pagina gemaakt met als titel Kobe Cornelissen CV.
 
 5. foto toevoegen
 
-     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en een afbeelding element naar de container gesleept. 
+     Klik op het plusje om een nieuwe container te maken, kies een lay-out en structuur. 
 
-     Ik heb een afbeelding van mezelf gekozen en geupload.
+     Sleep uit het menu links een afbeelding element naar de container. 
+
+     klik op het afbeelding element op de pagina, links in het menu kan er een afbeelding gekozen en geüpload worden. 
+
+     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en een afbeelding van mezelf gekozen en geüpload.
 
 6. tekst toevoegen
 
-     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en een koptekst en teksteditor element naar de container gesleept.
+     Klik op het plusje om een nieuwe container te maken, kies een lay-out en structuur.
 
-     Ik heb de koptekst "intro" genoemd en mijn intro geschreven in het teksteditor element. 
+     Sleep uit het menu links een koptekst en teksteditor element naar de container.
+
+     Klik op het koptekst of teksteditor element op de pagina, links in het menu kan de tekst aangepast worden.
+
+     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en ik heb de koptekst "intro" genoemd en mijn intro geschreven in het teksteditor element. 
 
 7. Lijst toevoegen
 
-     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en een koptekst en teksteditor element naar de container gesleept.
+     Klik op het plusje om een nieuwe container te maken, kies een lay-out en structuur.
 
-     Ik heb een lijst gemaakt voor mijn werkervaring. In het teksteditor element heb ik een ongenummerde lijst gemaakt en ingevuld. 
+     Sleep uit het menu links een koptekst en teksteditor element naar de container.
+
+     Klik op het koptekst of teksteditor element op de pagina, links in het menu kan de tekst aangepast worden.
+
+     Ik heb een container toegevoegd, flexbox en kolomrichting gekozen. Ik heb de koptekst "Werkervaring" genoemd en in het teksteditor element heb ik een ongenummerde lijst gemaakt en mijn werkervaring ingevuld. 
 
 8. 2 lijsten naast elkaar zetten
 
+     Klik op het plusje om een nieuwe container te maken, kies raster als lay-out en 2 kolommen als structuur.
+
+     Sleep uit het menu links een koptekst en teksteditor element naar elke kolom van de container.
+
+     Klik op het koptekst of teksteditor element op de pagina, links in het menu kan de tekst aangepast worden.
+
      Ik heb een container toegevoegd, raster met 2 kolommen en een koptekst en teksteditor element naar elke kolom gesleept.
 
-     Ik heb in de teksteditor elementen een lijst gemaakt met contact en opleidingen
+     Ik heb in beide teksteditor elementen een ongenummerde lijst gemaakt met contact en opleidingen als koptekst
 
 ### Voeg screenshots toe waarbij je de stappen aantoont.
 ### Voeg ook een screenshot toe met het eindresultaat.
