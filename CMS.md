@@ -110,7 +110,7 @@ docker-compose up -d
 
 ![elementor](https://github.com/kobecornelissen/project/assets/161326380/6c7dec26-e671-4db0-8c46-325a0861173b)
 
-     Ik heb een nieuwe pagina gemaakt met als titel Kobe Cornelissen CV.
+    Ik heb een nieuwe pagina gemaakt met als titel Kobe Cornelissen CV.
 
 
 
