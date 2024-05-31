@@ -110,6 +110,8 @@ docker-compose up -d
 
      Ik heb een nieuwe pagina gemaakt met als titel Kobe Cornelissen CV.
 
+![image](https://github.com/kobecornelissen/project/assets/161326380/61984a5d-5c5e-478b-b21c-d80d8dd863ea)
+
 ![elementor](https://github.com/kobecornelissen/project/assets/161326380/6c7dec26-e671-4db0-8c46-325a0861173b)
 
 5. foto toevoegen
@@ -168,5 +170,15 @@ docker-compose up -d
 
 9. styling
 
+     Klik op het element dat gestyled moet worden. selecteer in het menu links "style". Hier kan het lettertype, tekstkleur, grootte, etc. aangepast worden
+
+     Ik heb de kopteksten rood gemaakt, de gewone teksten zwart en het lettertype verandert naar "orienta".
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/826691e8-5bae-40ce-a7c1-6b17b0ed7328)
+![image](https://github.com/kobecornelissen/project/assets/161326380/7ede4f52-5ca8-4b44-9d64-1c12d131c9b7)
+
      
 ### Eindresultaat
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/b1ee052d-e1cf-41ba-a60c-482beb285763)
+![image](https://github.com/kobecornelissen/project/assets/161326380/8e57b541-0881-42e2-84f5-f7e6d86aaae0)
