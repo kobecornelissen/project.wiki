@@ -108,9 +108,9 @@ docker-compose up -d
 
      Geef de titel in van je pagina. Klik op bewerken met elementor om de pagina te bewerken.
 
-![elementor](https://github.com/kobecornelissen/project/assets/161326380/6c7dec26-e671-4db0-8c46-325a0861173b)
-
      Ik heb een nieuwe pagina gemaakt met als titel Kobe Cornelissen CV.
+
+![elementor](https://github.com/kobecornelissen/project/assets/161326380/6c7dec26-e671-4db0-8c46-325a0861173b)
 
 5. foto toevoegen
 
