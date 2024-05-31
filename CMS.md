@@ -144,7 +144,7 @@ docker-compose up -d
 
      Sleep uit het menu links een koptekst en teksteditor element naar de container.
 
-     Klik op het koptekst of teksteditor element op de pagina, links in het menu kan de tekst aangepast worden.
+     Klik op het koptekst of teksteditor element op de pagina, links in het menu kan de tekst aangepast worden en een lijst gemaakt worden.
 
      Ik heb een container toegevoegd, flexbox en kolomrichting gekozen. Ik heb de koptekst "Werkervaring" genoemd en in het teksteditor element heb ik een ongenummerde lijst gemaakt en mijn werkervaring ingevuld. 
 
@@ -162,5 +162,7 @@ docker-compose up -d
 
      Ik heb in beide teksteditor elementen een ongenummerde lijst gemaakt met contact en opleidingen als koptekst
 
-### Voeg screenshots toe waarbij je de stappen aantoont.
-### Voeg ook een screenshot toe met het eindresultaat.
+9. styling
+
+     
+### Eindresultaat
