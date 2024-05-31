@@ -148,6 +148,9 @@ docker-compose up -d
 
      Ik heb een container toegevoegd, flexbox en kolomrichting gekozen. Ik heb de koptekst "Werkervaring" genoemd en in het teksteditor element heb ik een ongenummerde lijst gemaakt en mijn werkervaring ingevuld. 
 
+![image](https://github.com/kobecornelissen/project/assets/161326380/5eaf2013-5f26-492b-b659-49e48fac0ec1)
+
+
 8. 2 lijsten naast elkaar zetten
 
      Klik op het plusje om een nieuwe container te maken, kies raster als lay-out en 2 kolommen als structuur.
