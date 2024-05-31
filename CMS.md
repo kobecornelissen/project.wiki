@@ -160,7 +160,11 @@ docker-compose up -d
 
      Ik heb een container toegevoegd, raster met 2 kolommen en een koptekst en teksteditor element naar elke kolom gesleept.
 
-     Ik heb in beide teksteditor elementen een ongenummerde lijst gemaakt met contact en opleidingen als koptekst
+     Ik heb in beide teksteditor elementen een ongenummerde lijst gemaakt met contact en opleidingen als koptekst.
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/2bccd520-c38b-4da0-80a4-8a3b3642f6b9)![image](https://github.com/kobecornelissen/project/assets/161326380/2e6d87d0-3d80-465d-b27b-ffecaba8bdff)
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/00098df9-0c28-4db5-84c7-17c86894846c)
 
 9. styling
 
