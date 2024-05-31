@@ -135,7 +135,8 @@ docker-compose up -d
 
      Ik heb een container toegevoegd, flexbox en kolomrichting gekozen en ik heb de koptekst "intro" genoemd en mijn intro geschreven in het teksteditor element. 
 
-![intro](https://github.com/kobecornelissen/project/assets/161326380/518ea18d-9df3-48b4-bbe0-5918f6405e8d)
+![intro](https://github.com/kobecornelissen/project/assets/161326380/518ea18d-9df3-48b4-bbe0-5918f6405e8d) ![image](https://github.com/kobecornelissen/project/assets/161326380/b0c55d13-52e6-4b60-84e8-d58acc87255e)
+
 
 7. Lijst toevoegen
 
