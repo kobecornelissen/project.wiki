@@ -112,8 +112,6 @@ docker-compose up -d
 
     Ik heb een nieuwe pagina gemaakt met als titel Kobe Cornelissen CV.
 
-
-
 5. foto toevoegen
 
      Klik op het plusje om een nieuwe container te maken, kies een lay-out en structuur. 
