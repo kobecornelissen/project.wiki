@@ -12,6 +12,29 @@ Documentdatabanken zijn van het type NoSQL-databank. Ze zijn ontworpen om data e
 mkdir mongodb-docker
 cd mongodb-docker
 ```
-3.  
+3. maak een docker-compose.yml bestand
+je kan best een tekst editor gebruiken, ik gebruik visual studio code: 
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/beb43b1e-e39c-43ad-a744-8adb546fd653)
+
+zet deze code in het bestand:
+```
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: example
+
+volumes:
+  mongo-data:
+```
 # Beheer
 ## 
