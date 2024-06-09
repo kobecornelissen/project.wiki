@@ -105,3 +105,56 @@ docker-compose down
 
 # Beheer
 
+* alle databases weergeven:
+
+```
+show dbs
+```
+
+* veranderen van database
+
+```
+use Mongodatabase
+```
+
+* Een collectie aanmaken
+
+```
+db.createCollection("MongoCollection")
+```
+
+* Collecties in een database weergeven
+
+```
+show collections
+```
+
+* Een collectie verwijderen
+
+```
+db.MongoCollection.drop()
+```
+
+* documenten in een collectie weergeven
+
+```
+db.MongoCollection.find()
+```
+
+* Een nieuw document toevoegen 
+
+```
+db.MongoCollection.insert({name: "Kobe Cornelissen", age: 26})
+```
+
+* Een document bijwerken
+
+```
+db.MongoCollection.update({name: "Kobe Cornelissen"}, {$set: {age: 27}})
+```
+
+* Een document verwijderen
+
+```
+db.MongoCollection.remove({name: "Kobe Cornelissen"})
+```
