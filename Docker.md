@@ -5,12 +5,21 @@ Docker is een open-source platform dat is ontworpen om het bouwen, delen en uitv
 ## Belangrijkste concepten
 ### Containers
 Docker-containers zijn draagbare, uitvoerbare eenheden die zijn gebaseerd op Docker-images. Elke container is geïsoleerd van andere containers en bevat alles wat nodig is om een specifieke applicatie uit te voeren, inclusief de runtime, bestanden en systeembronnen.
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/438cbfb0-f798-4a5a-87a0-3f8c7821e30b)
+
+
 ### Images
 Docker-images vormen de basis van Docker-containers. Een Docker-image is een read-only sjabloon waarmee een Docker-container kan worden gemaakt. Images bevatten de applicatiecode, runtime, bibliotheken, afhankelijkheden en andere configuratiebestanden die nodig zijn om een specifieke applicatie uit te voeren.
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/ff7d1d17-c5ba-4042-b380-6a9f4acdfeea)
+
 ### Dockerfile
 Een Dockerfile is een tekstbestand waarin de instructies staan voor het bouwen van een Docker-image. Het bevat alle stappen die nodig zijn om de omgeving te configureren, de applicatie te bouwen en de afbeelding te maken die nodig is om de applicatie uit te voeren in een container.
 ### Docker Hub
 Docker Hub is een centrale plaats waarin gebruikers docker images kunnen delen, opslaan, downloaden, beheren,...
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/ba09b471-8137-44e2-ae8e-0b35e64bfb53)
 
 Het maakt samenwerking eenvoudiger, versnelt ontwikkelingscycli en ondersteunt best practices in softwareontwikkeling en deployment.
 # Installatie-instructies
@@ -113,6 +122,9 @@ Als voorbeeld gebruiken we de Dockerfile van de Docker 101 tutorial.
 "-- production" Zorgt dat alleen de afhankelijkheden voor productie worden geïnstalleerd.
 
 "CMD" Het commando dat automatisch uitgevoerd wordt wanneer de container word gestart.
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/a0363332-d954-426b-b5a1-13d30386a0bf)
+
 
 # Docker Compose
 
