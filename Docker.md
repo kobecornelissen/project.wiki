@@ -57,6 +57,8 @@ Dit commando geeft een overzicht van welke containers er momenteel actief zijn o
    docker ps
 ```
 
+![image](https://github.com/kobecornelissen/project/assets/161326380/081b6150-e0df-48db-bb2e-b0480095c509)
+
 ## docker images
 Dit commando wordt gebruikt om een overzicht te krijgen van alle beschikbare Docker-images op het Docker-systeem.
 
