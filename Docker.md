@@ -35,6 +35,9 @@ Dit commando laat een Docker-container maken, configureren en starten op basis v
  "-p" staat voor poort.
 
 Gevolgd door de poort waarop de container moet runnen, gevolgd door de naam van de image.
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/b3b376be-ff5a-4f55-94c8-e5f993b69a5a)
+
 ## docker build
 Dit commando laat een Docker-image maken op basis van wat er in een Dockerfile staat.
 
