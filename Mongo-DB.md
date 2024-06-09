@@ -37,12 +37,19 @@ volumes:
   mongo-data:
 ```
 version: De versie van Docker Compose.
+
 services: Definieert de diensten die Docker Compose moet beheren.
+
 mongodb:
+
 image: De officiële MongoDB Docker image.
+
 container_name: De naam van de container.
+
 ports: Verbindt poort 27017 van de container met poort 27017 van de host.
+
 volumes: Maakt een named volume aan voor het persistent opslaan van data.
+
 environment: Stelt omgevingsvariabelen in voor de MongoDB-container, zoals de rootgebruikersnaam en wachtwoord.
 
 4. start de mongo DB container
