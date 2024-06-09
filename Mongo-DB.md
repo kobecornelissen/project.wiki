@@ -5,13 +5,17 @@ Mongo db is een document databank die word gebruikt om gegevens op te slaan en t
 
 ## document databank
 Documentdatabanken zijn van het type NoSQL-databank. Ze zijn ontworpen om data efficiënt op te slaan, op te halen en te beheren als documenten. De data in een document databank wordt niet opgeslagen in een schema met rijen en kolommen zoals bij sql. Deze documenten zijn in de meeste gevallen opgemaakt in JSON formaat, een lichtgewicht data-uitwisselingsformaat dat gemakkelijk leesbaar is voor mensen en eenvoudig te verwerken en te genereren door machines. Hierdoor zijn de databanken zeer makkelijk en schaalbaar. Omdat er geen relatie en structuur is tussen data wordt data vaak gedupliceerd. Dit heet Denormalization. 
+
 # Installatie
 1. zorg dat Docker desktop en docker compose geïnstalleerd zijn op je pc.
 2. maak een nieuwe directory voor je project:
+
 ```
 mkdir mongodb-docker
 cd mongodb-docker
 ```
+
+
 3. maak een docker-compose.yml bestand
 je kan best een tekst editor gebruiken, ik gebruik visual studio code: 
 
@@ -52,6 +56,7 @@ volumes: Maakt een named volume aan voor het persistent opslaan van data.
 
 environment: Stelt omgevingsvariabelen in voor de MongoDB-container, zoals de rootgebruikersnaam en wachtwoord.
 
+
 4. start de mongo DB container
 ```
 docker-compose up -d
@@ -62,6 +67,8 @@ docker ps
 ```
 
 ![image](https://github.com/kobecornelissen/project/assets/161326380/85960183-3582-4ec4-a18f-bba91c014718)
+
+
 
 5. Je kan vanaf nu verbinding maken met de mongo db. Je kan gebruik maken van een Mongo DB client of vanuit een andere container werken. Als je dezelfde configuratie als mij gebruikt is het standaard adres: mongodb://root:example@localhost:27017
 
@@ -85,6 +92,8 @@ mongo: Het commando om de mongo shell te starten.
 [download mongo db shell](https://www.mongodb.com/try/download/shell)
 
 ![Schermafbeelding 2024-06-06 151645](https://github.com/kobecornelissen/project/assets/161326380/6a815f38-7470-4573-ac4d-d33237c8760e)
+
+
 
 6. Stop de mongodb container
 
