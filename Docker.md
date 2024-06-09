@@ -126,3 +126,4 @@ Een service in Docker Compose vertegenwoordigt een container die een specifieke 
 Het Docker Compose-bestand is een YAML-configuratiebestand waarin je de services, netwerkinstellingen, volumes en andere configuratie-opties van je applicatie definieert. Dit bestand vormt de basis van je Docker Compose-project.
 
 ## Voorbeeld
+![image](https://github.com/kobecornelissen/project/assets/161326380/d2c5cafe-8b00-4644-a8e5-36417f00698f)
