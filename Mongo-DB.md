@@ -36,5 +36,42 @@ services:
 volumes:
   mongo-data:
 ```
+version: De versie van Docker Compose.
+services: Definieert de diensten die Docker Compose moet beheren.
+mongodb:
+image: De officiële MongoDB Docker image.
+container_name: De naam van de container.
+ports: Verbindt poort 27017 van de container met poort 27017 van de host.
+volumes: Maakt een named volume aan voor het persistent opslaan van data.
+environment: Stelt omgevingsvariabelen in voor de MongoDB-container, zoals de rootgebruikersnaam en wachtwoord.
+
+4. start de mongo DB container
+```
+docker-compose up -d
+```
+controleer eventueel of de container draait: 
+```
+docker ps
+```
+
+![image](https://github.com/kobecornelissen/project/assets/161326380/85960183-3582-4ec4-a18f-bba91c014718)
+
+5. Je kan vanaf nu verbinding maken met de mongo db. Je kan gebruik maken van een Mongo DB client of vanuit een andere container werken. Als je dezelfde configuratie als mij gebruikt is het standaard adres: mongodb://root:example@localhost:27017
+
+Ik heb de mongo db shell gebruikt met volgend commando:
+```
+docker exec -it mongodb mongo -u root -p example
+```
+
+[link tekst](https://www.mongodb.com/try/download/shell)
+
+![Schermafbeelding 2024-06-06 151645](https://github.com/kobecornelissen/project/assets/161326380/6a815f38-7470-4573-ac4d-d33237c8760e)
+
+6. Stop de mongodb container
+
+````
+docker-compose down
+```
+
 # Beheer
 ## 
