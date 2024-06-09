@@ -97,9 +97,11 @@ mongo: Het commando om de mongo shell te starten.
 
 6. Stop de mongodb container
 
-````
+
+```
 docker-compose down
 ```
+
 
 # Beheer
 
