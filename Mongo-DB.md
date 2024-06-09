@@ -12,6 +12,6 @@ Documentdatabanken zijn van het type NoSQL-databank. Ze zijn ontworpen om data e
 mkdir mongodb-docker
 cd mongodb-docker
 ```
-
+1. 
 # Beheer
 ## 
