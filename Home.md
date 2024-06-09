@@ -4,4 +4,4 @@ Welcome to the project wiki!
 
 [CMS](https://github.com/kobecornelissen/project/wiki/CMS)
 
-[MongoDB](https://github.com/kobecornelissen/project/wiki/Docker)
+[MongoDB](https://github.com/kobecornelissen/project/wiki/Mongo-DB)
