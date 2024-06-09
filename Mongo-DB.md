@@ -70,7 +70,19 @@ Ik heb de mongo db shell gebruikt met volgend commando:
 docker exec -it mongodb mongo -u root -p example
 ```
 
-[link tekst](https://www.mongodb.com/try/download/shell)
+docker exec: Voert een commando uit in een draaiende container.
+
+-it: Maakt de verbinding interactief.
+
+mongodb: De naam van de MongoDB-container (zoals gedefinieerd in docker-compose.yml).
+
+mongo: Het commando om de mongo shell te starten.
+
+-u root: Geeft de gebruikersnaam op.
+
+-p example: Geeft het wachtwoord op.
+
+[download mongo db shell](https://www.mongodb.com/try/download/shell)
 
 ![Schermafbeelding 2024-06-06 151645](https://github.com/kobecornelissen/project/assets/161326380/6a815f38-7470-4573-ac4d-d33237c8760e)
 
@@ -81,4 +93,4 @@ docker-compose down
 ```
 
 # Beheer
-## 
+
